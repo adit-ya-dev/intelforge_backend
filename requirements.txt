@@ -1,0 +1,38 @@
+# Core
+crewai==1.5.0
+crewai-tools==1.5.0
+langchain==0.3.13
+langchain-openai==0.2.14
+langchain-community==0.3.13
+langchain-core==0.3.29
+pydantic>=2.11.9
+python-dotenv>=1.1.1
+
+# Database
+supabase==2.10.0
+postgrest==0.18.0
+storage3==0.8.1
+realtime==2.0.5
+
+# AI
+openai==1.58.1
+anthropic==0.40.0
+
+# Config & Utilities
+apscheduler==3.10.4
+pytz==2024.2
+requests==2.31.0
+beautifulsoup4>=4.13.4
+lxml==5.1.0
+html5lib==1.1
+urllib3==2.1.0
+certifi==2024.8.30
+xmltodict==0.14.2
+defusedxml==0.7.1
+jsonschema==4.23.0
+python-dateutil==2.9.0
+python-slugify==8.0.4
+tenacity==9.0.0
+ratelimit==2.2.1
+colorama==0.4.6
+python-json-logger==2.0.7
